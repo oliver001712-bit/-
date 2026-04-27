@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>龍井珍饌 | 雅緻地景</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .grain-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3ExternalIcon%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+        .tea-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #4A6741 50%, transparent);
+            opacity: 0.2;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#763314",
+                        "outline": "#73796f",
+                        "surface-bright": "#fbf9f4",
+                        "primary-fixed-dim": "#afd0a1",
+                        "secondary-fixed-dim": "#ffb598",
+                        "surface-container-highest": "#e4e2dd",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#324e2a",
+                        "on-primary-fixed": "#062104",
+                        "surface": "#fbf9f4",
+                        "tertiary-fixed": "#ffdcbd",
+                        "surface-container-low": "#f5f3ee",
+                        "outline-variant": "#c3c8bd",
+                        "surface-variant": "#e4e2dd",
+                        "on-tertiary-fixed": "#2c1600",
+                        "secondary-fixed": "#ffdbce",
+                        "on-tertiary-fixed-variant": "#623f18",
+                        "on-background": "#1b1c19",
+                        "inverse-primary": "#afd0a1",
+                        "secondary-container": "#fd9e77",
+                        "on-secondary-container": "#763315",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#934a29",
+                        "on-surface": "#1b1c19",
+                        "surface-dim": "#dbdad5",
+                        "primary-container": "#4a6741",
+                        "inverse-on-surface": "#f2f1ec",
+                        "on-primary-container": "#c2e4b4",
+                        "surface-container-high": "#eae8e3",
+                        "on-error-container": "#93000a",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#370e00",
+                        "primary": "#334f2b",
+                        "tertiary": "#644019",
+                        "on-error": "#ffffff",
+                        "surface-container": "#f0eee9",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#f0bd8b",
+                        "background": "#fbf9f4",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#7e572e",
+                        "on-surface-variant": "#434840",
+                        "on-tertiary-container": "#ffd2a8",
+                        "surface-tint": "#496640",
+                        "primary-fixed": "#caecbc",
+                        "inverse-surface": "#30312e"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Noto Serif"],
+                        "headline-lg": ["Noto Serif"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "headline-md": ["Noto Serif"],
+                        "label-lg": ["Be Vietnam Pro"],
+                        "label-sm": ["Be Vietnam Pro"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed antialiased overflow-x-hidden">
+<div class="fixed inset-0 grain-overlay z-[9999]"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 md:px-24 py-5 max-w-screen-2xl mx-auto bg-[#F9F8F6] border-b border-[#4A6741]/10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#4A6741]" data-icon="spa">spa</span>
+<span class="text-2xl font-['Noto_Serif'] font-serif italic text-[#4A6741] tracking-wide">御園珍饌</span>
+</div>
+<button class="bg-primary-container text-on-primary-container px-5 py-2 rounded-lg font-label-lg hover:opacity-90 transition-all duration-300 active:scale-95">
+            立即訂位
+        </button>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[751px] w-full overflow-hidden flex items-center justify-center text-center px-6">
+<div class="absolute inset-0 z-0">
+<img alt="台中龍井美食之光：御園珍饌" class="w-full h-full object-cover brightness-75 scale-105" data-alt="Exquisite traditional Chinese restaurant interior with dark wood carvings, soft warm lanterns, and floor-to-ceiling windows overlooking misty green tea plantations" src="hero.png"/>
+</div>
+<div class="relative z-10 max-w-4xl">
+<p class="font-label-lg text-white mb-4 tracking-[0.2em] uppercase">始於 1928 年</p>
+<h1 class="font-display-lg text-display-lg text-white mb-6 drop-shadow-md">龍井美食之光：御園珍饌</h1>
+<p class="font-body-lg text-white/90 max-w-xl mx-auto italic">當海線風情遇見匠心傳承的烹飪美學。</p>
+<div class="mt-10 tea-divider mx-auto w-24"></div>
+</div>
+</section>
+<!-- Restaurant Introduction -->
+<section class="py-24 px-6 md:px-24 max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2 space-y-8">
+<h2 class="font-headline-lg text-headline-lg text-primary">浸潤於傳統的瑰寶</h2>
+<div class="space-y-4 font-body-lg text-on-surface-variant leading-relaxed">
+<p>御園珍饌座落於台中龍井的寧靜一隅，由三代人共同經營，始終秉承單一信念：頌揚土地與餐盤間的共生關係。</p>
+<p>每一道菜餚都是對傳統的致敬。我們選用上等茶葉入饌，並搭配來自台中在地小農的鮮活食材。這不僅是一場饗宴，更是一段穿越大肚山脈與海線四季的靜謐旅程。</p>
+</div>
+<div class="pt-4">
+<span class="inline-flex items-center gap-2 text-secondary font-label-lg">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+                        在地永續採購食材
+                    </span>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<div class="relative">
+<img alt="烹飪藝術" class="rounded-xl shadow-xl w-full h-[500px] object-cover" data-alt="Close-up of a master chef hands delicately placing fresh tea leaves on top of a perfectly glazed seafood dish in a ceramic bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCP5Ra_30ho2vZ6fQJ3lY1C54yGxV-IVINLE7fACRzIHIunBHWaPVnNj0Pq0oKInHnwVI6_FgVjsJp8jFFivt3JlxT4ZkFTzOGEdKplMaf-EKseUyenowPWYHejDMM8WIzbgiDTbDrfVbgLgWXKAhz8rLFYEHAC5iLeVf9_QEoTnV1nk929ZuFXEK3zIIfVPndA0lYybknl7dq1aUtlLXv1lzmR9Tx1F1CvkzyHd7hxgVqnb7Cso-svF-kQeqUgzpLdMVGW1HKNh7Y"/>
+<div class="absolute -bottom-6 -left-6 bg-surface-container-high p-8 rounded-lg shadow-lg hidden md:block border border-outline-variant/30">
+<p class="font-display-lg text-primary text-4xl">96</p>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-tighter">載匠心工藝</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Highlights (Bento Grid Style) -->
+<section class="py-24 bg-surface-container-low px-6 md:px-24">
+<div class="max-w-6xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<span class="text-secondary font-label-lg tracking-widest uppercase">菜單珍饌</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mt-2">名廚招牌傑作</h2>
+</div>
+<p class="font-body-md text-on-surface-variant max-w-xs text-right hidden md:block">平衡東方烹飪美學五元素的精緻佳餚。</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Item 1: Longjing Shrimp -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl aspect-[16/9] shadow-sm">
+<img alt="龍井蝦仁" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ADBb0ugwMuoYWpxFKMWJM04ws9OiFrSpE7-PACKkOHnR3g7JYq8B9sh3e43Ne49qrfj9WZMwsCBVo0MKnjVowy8Ym-ulv-rzCYuaUcVjU6qkHMIHvWkJPvAzp3tNajrTiJxEZJFugZ03vdn1h5P9H4Mv17EIMkzI8JhRGNPIaKuJ_GhtmCUHp6WDmMjiZGM1fgoGZ8QT8wObTpWj0I-CCekIRM2i4u_apRwI0snryfTEnbxABAknC5UObk9bWQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-8">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-label-lg w-fit mb-3">招牌</span>
+<h3 class="text-white font-headline-md text-headline-md mb-2">極品龍井清炒蝦仁</h3>
+<p class="text-white/80 font-body-md max-w-lg">選用鮮甜河蝦融入清香茶葉，演繹經典茶食風味。</p>
+</div>
+</div>
+<!-- Item 2: Dongpo Pork -->
+<div class="md:col-span-4 group bg-surface p-6 rounded-xl border border-outline-variant/20 flex flex-col">
+<div class="h-48 mb-6 overflow-hidden rounded-lg">
+<img alt="東坡肉" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0uj5SHf05RRo_Ytr3TNr0OtafDRDBbpV2U3OB3YlNT6w2yysfBcCeQ2SGLTCKptyaRCWrjy_dlV4VFlE214UorS0zeAtqnQn262Wfta4pZ7U0DL-9X1umyZEOEerOu9CqTA1meyln-nh3cKg3peJxqzYIwSw2QBKgZ-YvhXz4MglkOynkRqJk7yRV5hIGo4BuqT2-ugdlU345UBAkd1Ga-R-jiHdNN-oocqPl6EJxVRmDTJRGClg2ixURU0"/>
+</div>
+<h3 class="text-primary font-headline-md text-2xl mb-2">台式風味東坡肉</h3>
+<p class="text-on-surface-variant font-body-md mb-4 flex-grow">傳承三代的獨家秘方，選用本地黑豬肉，慢火燉煮出入口即化的質感。</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="font-label-lg text-secondary">NT$ 580</span>
+<span class="material-symbols-outlined text-outline" data-icon="restaurant">restaurant</span>
+</div>
+</div>
+<!-- Item 3: Local Fish -->
+<div class="md:col-span-4 group bg-surface p-6 rounded-xl border border-outline-variant/20 flex flex-col">
+<div class="h-48 mb-6 overflow-hidden rounded-lg">
+<img alt="海線鮮魚" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/ADBb0ujUUGwMmjNFuTXoN-ej-AzJFfL7dqXt2Ntmxv8gswDEf80QBgtwPP9d-CYwkP3zv2bhcxd3sI27HZAK_JDJQwWMexvMJuZk_kDw2X-J1QPzwpcwS7030hn35md9564yoV8ezw4Y54KNb48nnfHmLUJ1fmCL1RZ-xU0RnLsEc59vxnWy8axjGqcRqmQASgI88en-M0ozS1DONm1TCBXNYpNROnIPqmZh5BBHRr_-7d2bruwAkPdw4fmwxJg"/>
+</div>
+<h3 class="text-primary font-headline-md text-2xl mb-2">御園醋溜鮮魚</h3>
+<p class="text-on-surface-variant font-body-md mb-4 flex-grow">選用當日產地直送鮮魚，搭配主廚特製糖醋醬汁，風味絕佳。</p>
+<div class="flex items-center justify-between mt-auto">
+<span class="font-label-lg text-secondary">NT$ 720</span>
+<span class="material-symbols-outlined text-outline" data-icon="water_drop">water_drop</span>
+</div>
+</div>
+<!-- Item 4: Tea Ceremony -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-xl aspect-[16/9] shadow-sm">
+<img alt="御園茶禮" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ADBb0uirWT96U1QqtIrUVg9PGGo_W4I4r6pbyePZzIDU-7dvzgq5xrRmy_me9LrF5j9IFPwxipr4QUdriHz3Ia2O60Qv_3lxxnz6lDOM4asHu814VHD1edDzG8Q_DZLoCGVaU9SaaBJTlt7APcP-SP0VWsOhLVe33wvHNPiGtvelQMaxWgQZODlnb7Ufe7gPR0W-nbR8tPruhjl8OKewQwQUne6b2PRRxOuGGrT6Jk9lVQ6p3OrR7h7A3LFcTog"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-8">
+<h3 class="text-white font-headline-md text-headline-md mb-2">御園茶禮儀式</h3>
+<p class="text-white/80 font-body-md max-w-lg">精選台灣在地頂級茶品，佐以手工匠心茶點，體驗龍井靜謐禪意。</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Map -->
+<section class="py-24 px-6 md:px-24 max-w-6xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">尋覓御園</h2>
+<p class="font-body-md text-on-surface-variant">我們位於台中龍井區，靜候您的光臨。</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+<div class="md:col-span-2 rounded-2xl overflow-hidden shadow-inner border border-outline-variant/30 h-[450px]">
+<div class="w-full h-full bg-surface-container-highest flex items-center justify-center relative">
+<!-- Placeholder for Map -->
+<img alt="台中龍井地圖" class="absolute inset-0 w-full h-full object-cover opacity-60" data-alt="Stylized map showing the coastal region and hills of Longjing District, Taichung, with artistic topography lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5pR20HWMGOL485HJRfiqZ_-I5nlcvCEvj3PIfd-yl4BWGMrhzWhluDXGluSyaqGsVp5lxQC2KLH92IWOcOguY0lCmBoh3DN8dRt8wf8p12FRINNJ3za69_P6AbbBqfrkpVH1dp3P7IeQWXU2MmY5NziVVJPeTAB8ouQcjH3oNGUy6lHn-2viJ0OmqNHlwau9XSluXV4AC96z7UZd9c6S6Xqqtisy6xmjxa6hT7GINAWhdLc7KOMIruGUsHqGqC-2YtWI7eGNJciM"/>
+<div class="relative z-10 flex flex-col items-center gap-4">
+<div class="w-16 h-16 bg-primary-container text-on-primary-container rounded-full flex items-center justify-center shadow-lg animate-bounce">
+<span class="material-symbols-outlined text-3xl" data-icon="location_on" data-weight="fill" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<span class="bg-white/90 backdrop-blur px-4 py-2 rounded-full font-label-lg shadow-sm">台中市龍井區沙田路 88 號</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container p-8 rounded-2xl flex flex-col justify-between border border-outline-variant/20">
+<div class="space-y-8">
+<div>
+<h4 class="font-label-lg text-secondary mb-3 uppercase tracking-wider">地址</h4>
+<p class="font-body-md text-on-surface">台灣台中市<br/>龍井區沙田路 88 號</p>
+</div>
+<div>
+<h4 class="font-label-lg text-secondary mb-3 uppercase tracking-wider">營業時間</h4>
+<ul class="font-body-md text-on-surface space-y-2">
+<li class="flex justify-between"><span>週一 至 週五</span> <span>11:00 - 21:00</span></li>
+<li class="flex justify-between"><span>週六 至 週日</span> <span>10:30 - 22:00</span></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-secondary mb-3 uppercase tracking-wider">聯繫電話</h4>
+<p class="font-body-md text-on-surface">+886 (04) 2635-8888</p>
+</div>
+</div>
+<button class="w-full mt-8 border border-primary text-primary py-3 rounded-lg font-label-lg hover:bg-primary hover:text-on-primary transition-all duration-300">
+                        獲取路線
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-8 md:px-24 flex flex-col md:flex-row justify-between items-start gap-8 bg-[#F9F8F6] border-t border-[#4A6741]/20 font-['Noto_Serif'] text-sm leading-relaxed">
+<div class="max-w-xs">
+<span class="text-lg font-serif text-[#4A6741] mb-4 block">御園珍饌</span>
+<p class="text-stone-600 mb-6">在台中龍井的暖陽下，透過在地食材入饌的精緻餐飲，培育心靈的寧靜。</p>
+<p class="text-stone-500">© 2024 御園珍饌。靜謐之藝。</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12">
+<div class="flex flex-col gap-3">
+<span class="text-[#4A6741] font-bold mb-1">探索</span>
+<a class="text-stone-600 hover:text-[#4A6741] transition-colors" href="#">御園之美</a>
+<a class="text-stone-600 hover:text-[#4A6741] transition-colors" href="#">菜單詳情</a>
+<a class="text-stone-600 hover:text-[#4A6741] transition-colors" href="#">在地傳承</a>
+</div>
+<div class="flex flex-col gap-3">
+<span class="text-[#4A6741] font-bold mb-1">服務</span>
+<a class="text-stone-600 hover:text-[#4A6741] transition-colors" href="#">線上訂位</a>
+<a class="text-stone-600 hover:text-[#4A6741] transition-colors" href="#">聯繫我們</a>
+<a class="text-stone-600 hover:text-[#4A6741] transition-colors" href="#">加入我們</a>
+</div>
+<div class="flex flex-col gap-3 col-span-2 md:col-span-1">
+<span class="text-[#4A6741] font-bold mb-1">社群</span>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-stone-500 cursor-pointer hover:text-[#4A6741]" data-icon="share">share</span>
+<span class="material-symbols-outlined text-stone-500 cursor-pointer hover:text-[#4A6741]" data-icon="photo_camera">photo_camera</span>
+<span class="material-symbols-outlined text-stone-500 cursor-pointer hover:text-[#4A6741]" data-icon="chat">chat</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
